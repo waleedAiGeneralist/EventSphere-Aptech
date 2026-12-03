@@ -1,0 +1,246 @@
+[
+  {
+    "_id": {
+      "$oid": "6b06b10f703590305ba6c4bd"
+    },
+    "user": {
+      "$oid": "6b06b10a7bb2cd4068ef1d79"
+    },
+    "companyName": "TechVision Labs",
+    "industry": "AI & Cloud Software",
+    "tagline": "Intelligent Automation for Modern Enterprises",
+    "description": "TechVision Labs builds enterprise cloud analytics, automated QA pipelines, and edge AI vision systems.",
+    "logoUrl": "",
+    "website": "https://techvision-labs.example.com",
+    "contactPerson": "Ayesha Khan",
+    "contactEmail": "techvision@eventsphere.com",
+    "contactPhone": "+92-300-5550101",
+    "address": "Shahrah-e-Faisal, Karachi",
+    "productsServices": [
+      {
+        "name": "VisionCore AI",
+        "category": "Software",
+        "description": "Real-time retail & warehouse analytics platform",
+        "_id": {
+          "$oid": "6b06b10f703590305ba6c4be"
+        }
+      },
+      {
+        "name": "CloudPulse Monitor",
+        "category": "SaaS",
+        "description": "Zero-downtime infrastructure observability",
+        "_id": {
+          "$oid": "6b06b10f703590305ba6c4bf"
+        }
+      }
+    ],
+    "documents": [
+      {
+        "name": "TechVision Labs Registration.pdf",
+        "docType": "Business License",
+        "fileUrl": "https://example.com/docs/license.pdf",
+        "_id": {
+          "$oid": "6b06b10f703590305ba6c4c0"
+        },
+        "uploadedAt": {
+          "$date": "2026-11-25T09:57:35.893Z"
+        }
+      }
+    ],
+    "socialLinks": {
+      "linkedin": "",
+      "twitter": "",
+      "instagram": ""
+    },
+    "createdAt": {
+      "$date": "2026-11-25T09:57:35.895Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-25T09:57:35.895Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b06b10f703590305ba6c4c1"
+    },
+    "user": {
+      "$oid": "6b06b10a7bb2cd4068ef1d7e"
+    },
+    "companyName": "Nexus AI Solutions",
+    "industry": "Fintech & Cybersecurity",
+    "tagline": "Securing Digital Commerce at Scale",
+    "description": "Next-generation fraud detection, biometric KYC verification, and real-time payment security gateways.",
+    "logoUrl": "",
+    "website": "https://nexus-ai.example.com",
+    "contactPerson": "Bilal Raza",
+    "contactEmail": "nexusai@eventsphere.com",
+    "contactPhone": "+92-321-5550202",
+    "address": "Gulberg III, Lahore",
+    "productsServices": [
+      {
+        "name": "ShieldPay Guard",
+        "category": "Security",
+        "description": "ML-powered transaction anomaly firewall",
+        "_id": {
+          "$oid": "6b06b10f703590305ba6c4c2"
+        }
+      },
+      {
+        "name": "VerifyID SDK",
+        "category": "Identity",
+        "description": "Instant liveness and document verification",
+        "_id": {
+          "$oid": "6b06b10f703590305ba6c4c3"
+        }
+      }
+    ],
+    "documents": [
+      {
+        "name": "Nexus AI Solutions Registration.pdf",
+        "docType": "Business License",
+        "fileUrl": "https://example.com/docs/license.pdf",
+        "_id": {
+          "$oid": "6b06b10f703590305ba6c4c4"
+        },
+        "uploadedAt": {
+          "$date": "2026-11-25T09:57:35.899Z"
+        }
+      }
+    ],
+    "socialLinks": {
+      "linkedin": "",
+      "twitter": "",
+      "instagram": ""
+    },
+    "createdAt": {
+      "$date": "2026-11-25T09:57:35.900Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-25T09:57:35.900Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b06b10f703590305ba6c4c5"
+    },
+    "user": {
+      "$oid": "6b06b10a7bb2cd4068ef1d83"
+    },
+    "companyName": "EcoPulse Robotics",
+    "industry": "CleanTech & IoT",
+    "tagline": "Smart Sensors for Sustainable Industry",
+    "description": "Industrial solar telemetry, smart grid micro-controllers, and energy efficiency auditing hardware.",
+    "logoUrl": "",
+    "website": "https://ecopulse.example.com",
+    "contactPerson": "Sana Tariq",
+    "contactEmail": "ecopulse@eventsphere.com",
+    "contactPhone": "+92-333-5550303",
+    "address": "Blue Area, Islamabad",
+    "productsServices": [
+      {
+        "name": "SolarGrid Node",
+        "category": "Hardware",
+        "description": "IoT inverter telemetry & predictive maintenance",
+        "_id": {
+          "$oid": "6b06b10f703590305ba6c4c6"
+        }
+      },
+      {
+        "name": "EcoTrack Dashboard",
+        "category": "Analytics",
+        "description": "Carbon footprint & energy KPI tracker",
+        "_id": {
+          "$oid": "6b06b10f703590305ba6c4c7"
+        }
+      }
+    ],
+    "documents": [
+      {
+        "name": "EcoPulse Robotics Registration.pdf",
+        "docType": "Business License",
+        "fileUrl": "https://example.com/docs/license.pdf",
+        "_id": {
+          "$oid": "6b06b10f703590305ba6c4c8"
+        },
+        "uploadedAt": {
+          "$date": "2026-11-25T09:57:35.902Z"
+        }
+      }
+    ],
+    "socialLinks": {
+      "linkedin": "",
+      "twitter": "",
+      "instagram": ""
+    },
+    "createdAt": {
+      "$date": "2026-11-25T09:57:35.902Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-25T09:57:35.902Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b06b10f703590305ba6c4c9"
+    },
+    "user": {
+      "$oid": "6b0299c4698b7262a0fa85a3"
+    },
+    "companyName": "Sygnea Digital Solutions",
+    "industry": "Technology & Digital Products",
+    "tagline": "Building High-Impact Web & AI Experiences",
+    "description": "Full-stack product engineering, custom e-commerce ecosystems, and AI-driven workflow automation for growing brands.",
+    "logoUrl": "",
+    "website": "https://sygnea-digital.example.com",
+    "contactPerson": "Waleed",
+    "contactEmail": "waleed@gmail.com",
+    "contactPhone": "+92-300-5550199",
+    "address": "Clifton Block 5, Karachi",
+    "productsServices": [
+      {
+        "name": "Fabriqa Commerce Suite",
+        "category": "E-Commerce",
+        "description": "Omnichannel storefront and inventory portal",
+        "_id": {
+          "$oid": "6b06b10f703590305ba6c4ca"
+        }
+      },
+      {
+        "name": "AI Launchpad Copilot",
+        "category": "AI Services",
+        "description": "Custom workflow automation and agent tooling",
+        "_id": {
+          "$oid": "6b06b10f703590305ba6c4cb"
+        }
+      }
+    ],
+    "documents": [
+      {
+        "name": "Company_Registration_NTN.pdf",
+        "docType": "Business License",
+        "fileUrl": "https://example.com/docs/sygnea-ntn.pdf",
+        "_id": {
+          "$oid": "6b06b10f703590305ba6c4cc"
+        },
+        "uploadedAt": {
+          "$date": "2026-11-25T09:57:35.904Z"
+        }
+      }
+    ],
+    "socialLinks": {
+      "linkedin": "https://linkedin.com/company/sygnea-digital",
+      "twitter": "https://x.com/sygneadigital",
+      "instagram": "https://instagram.com/sygneadigital"
+    },
+    "createdAt": {
+      "$date": "2026-11-25T09:57:35.905Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-25T09:57:35.905Z"
+    },
+    "__v": 0
+  }
+]

@@ -1,0 +1,130 @@
+[
+  {
+    "_id": {
+      "$oid": "6b01f1019d0b4ec914bb9397"
+    },
+    "name": "Shaikh Anamil Iqbal",
+    "email": "anamil@gmail.com",
+    "password": "$2b$10$xMdtuNO/3WbHh0pIKQmv.OpVjLtjYmJMM/8uf1Xyz8XslRNKYdRBy",
+    "role": "attendee",
+    "createdAt": {
+      "$date": "2026-11-21T19:29:05.836Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-22T09:20:54.510Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b01f1549d0b4ec914bb9398"
+    },
+    "name": "Shaikh Anzal Iqbal",
+    "email": "anzal@gmail.com",
+    "password": "$2b$10$lvpWdVlYRJjh8yWLFhN87eyQY5XYcLSP6ehytVuWjR5muMSUaThN.",
+    "role": "admin",
+    "createdAt": {
+      "$date": "2026-11-21T19:30:28.183Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-22T07:49:58.357Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0299c4698b7262a0fa85a3"
+    },
+    "name": "Waleed",
+    "email": "waleed@gmail.com",
+    "password": "$2b$10$ggc5wIdtYn66bZVaFey5xeeAlNbQEM/wpiDobqnQW95/iDqOyGP2q",
+    "role": "exhibutor",
+    "createdAt": {
+      "$date": "2026-11-22T07:29:08.183Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-22T07:50:16.414Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0590ff0d54a95a4a8826df"
+    },
+    "name": "Shaikh Anzal Iqbal",
+    "email": "anzaliqbal3@gmail.com",
+    "password": "$2b$10$UHKmgjeX4sM6WVCXX.A09OHErtjG0XvoLoYAAAWCV3aR6LkBtFz1e",
+    "role": "attendee",
+    "createdAt": {
+      "$date": "2026-11-24T13:28:31.662Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-24T13:53:00.610Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b0597387ae8395efdadd4f2"
+    },
+    "name": "miyema4862",
+    "email": "miyema4862@bcough.com",
+    "password": "$2b$10$wyVG.NsHtHXp2ZxU0hRAwuqDEYnIm3J6m2XT6lpunOPEjSXhzby9.",
+    "role": "attendee",
+    "createdAt": {
+      "$date": "2026-11-24T13:55:08.545Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-24T13:57:22.948Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b06b10a7bb2cd4068ef1d79"
+    },
+    "name": "Ayesha Khan",
+    "email": "techvision@eventsphere.com",
+    "password": "$2b$10$8x1l1zKVL4ptWL8DoHPL4OYvyQt..IyEFo2nKItAicVlDnAfyAIjC",
+    "role": "exhibutor",
+    "createdAt": {
+      "$date": "2026-11-25T09:57:30.514Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-25T09:57:30.514Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b06b10a7bb2cd4068ef1d7e"
+    },
+    "name": "Bilal Raza",
+    "email": "nexusai@eventsphere.com",
+    "password": "$2b$10$8x1l1zKVL4ptWL8DoHPL4OYvyQt..IyEFo2nKItAicVlDnAfyAIjC",
+    "role": "exhibutor",
+    "createdAt": {
+      "$date": "2026-11-25T09:57:30.521Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-25T09:57:30.521Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b06b10a7bb2cd4068ef1d83"
+    },
+    "name": "Sana Tariq",
+    "email": "ecopulse@eventsphere.com",
+    "password": "$2b$10$8x1l1zKVL4ptWL8DoHPL4OYvyQt..IyEFo2nKItAicVlDnAfyAIjC",
+    "role": "exhibutor",
+    "createdAt": {
+      "$date": "2026-11-25T09:57:30.525Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-25T09:57:30.525Z"
+    },
+    "__v": 0
+  }
+]

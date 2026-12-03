@@ -1,0 +1,184 @@
+[
+  {
+    "_id": {
+      "$oid": "6b06b10f703590305ba6c4cd"
+    },
+    "title": "Tech & Innovation Expo 2026",
+    "theme": "AI, Cloud & Next-Gen Digital Infrastructure",
+    "category": "Technology",
+    "startDate": {
+      "$date": "2026-12-10T09:00:00.000Z"
+    },
+    "endDate": {
+      "$date": "2026-12-12T18:00:00.000Z"
+    },
+    "location": "Karachi, Pakistan",
+    "venue": "Karachi Expo Centre - Hall A",
+    "description": "Pakistan’s premier technology showcase bringing together software pioneers, AI startups, hardware makers, and enterprise buyers.",
+    "registrationDeadline": {
+      "$date": "2026-12-05T23:59:59.000Z"
+    },
+    "status": "upcoming",
+    "floorPlan": {
+      "hallName": "Hall A - Innovation Pavilion",
+      "rows": 3,
+      "cols": 4,
+      "zones": [
+        "Zone A (Main Entrance)",
+        "Zone B (Central Island)",
+        "Zone C (Tech Lounge)"
+      ]
+    },
+    "requiredDocuments": [
+      "Business Registration / NTN",
+      "Product Brochure",
+      "Authorized Representative ID"
+    ],
+    "schedule": [
+      {
+        "title": "Opening Keynote: Future of Applied AI",
+        "speaker": "Dr. Kamran Siddiqui",
+        "topic": "Enterprise AI",
+        "location": "Main Auditorium",
+        "timeSlot": "Day 1 • 10:00 AM - 11:30 AM",
+        "_id": {
+          "$oid": "6b06b10f703590305ba6c4ce"
+        }
+      },
+      {
+        "title": "Exhibitor Networking & Collaboration Mixer",
+        "speaker": "EventSphere Team",
+        "topic": "B2B Partnerships",
+        "location": "Zone C Lounge",
+        "timeSlot": "Day 1 • 04:00 PM - 06:00 PM",
+        "_id": {
+          "$oid": "6b06b10f703590305ba6c4cf"
+        }
+      }
+    ],
+    "organizer": {
+      "$oid": "6b01f1549d0b4ec914bb9398"
+    },
+    "createdAt": {
+      "$date": "2026-11-25T09:57:35.907Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-25T09:57:35.907Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b06b10f703590305ba6c4d0"
+    },
+    "title": "Global Trade & Digital Commerce Summit 2026",
+    "theme": "Cross-Border Retail, Logistics & Fintech",
+    "category": "Commerce",
+    "startDate": {
+      "$date": "2026-12-18T09:00:00.000Z"
+    },
+    "endDate": {
+      "$date": "2026-12-20T18:00:00.000Z"
+    },
+    "location": "Lahore, Pakistan",
+    "venue": "Lahore International Convention Centre - Pavilion B",
+    "description": "Connecting e-commerce platforms, payment gateways, logistics providers, and retail brands across South Asia.",
+    "registrationDeadline": {
+      "$date": "2026-12-12T23:59:59.000Z"
+    },
+    "status": "upcoming",
+    "floorPlan": {
+      "hallName": "Pavilion B - Commerce Floor",
+      "rows": 3,
+      "cols": 4,
+      "zones": [
+        "Zone A (Retail Front)",
+        "Zone B (Fintech Hub)",
+        "Zone C (Logistics Bay)"
+      ]
+    },
+    "requiredDocuments": [
+      "Company Profile PDF",
+      "Tax Compliance Certificate"
+    ],
+    "schedule": [
+      {
+        "title": "Scaling Direct-to-Consumer Brands",
+        "speaker": "Nadia Farooq",
+        "topic": "E-Commerce Growth",
+        "location": "Stage 1",
+        "timeSlot": "Day 1 • 11:00 AM - 12:30 PM",
+        "_id": {
+          "$oid": "6b06b10f703590305ba6c4d1"
+        }
+      }
+    ],
+    "organizer": {
+      "$oid": "6b01f1549d0b4ec914bb9398"
+    },
+    "createdAt": {
+      "$date": "2026-11-25T09:57:35.909Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-25T09:57:35.909Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b06b10f703590305ba6c4d2"
+    },
+    "title": "Green Energy & Sustainability Fair 2026",
+    "theme": "CleanTech, Solar Microgrids & Smart Cities",
+    "category": "Sustainability",
+    "startDate": {
+      "$date": "2027-01-15T09:00:00.000Z"
+    },
+    "endDate": {
+      "$date": "2027-01-17T17:00:00.000Z"
+    },
+    "location": "Islamabad, Pakistan",
+    "venue": "Jinnah Convention Centre - Main Hall",
+    "description": "Annual exhibition spotlighting renewable energy, EV infrastructure, IoT telemetry, and sustainable industrial design.",
+    "registrationDeadline": {
+      "$date": "2027-01-05T23:59:59.000Z"
+    },
+    "status": "upcoming",
+    "floorPlan": {
+      "hallName": "Main Hall - CleanTech Arena",
+      "rows": 3,
+      "cols": 4,
+      "zones": [
+        "Zone A (Solar & Grid)",
+        "Zone B (Smart Mobility)",
+        "Zone C (Green Startups)"
+      ]
+    },
+    "requiredDocuments": [
+      "Business License",
+      "Safety & Compliance Sheet"
+    ],
+    "schedule": [
+      {
+        "title": "Smart Microgrids for Industrial Parks",
+        "speaker": "Engr. Tariq Mahmood",
+        "topic": "Clean Energy",
+        "location": "Main Hall",
+        "timeSlot": "Day 1 • 10:30 AM - 12:00 PM",
+        "_id": {
+          "$oid": "6b06b10f703590305ba6c4d3"
+        }
+      }
+    ],
+    "organizer": {
+      "$oid": "6b01f1549d0b4ec914bb9398"
+    },
+    "createdAt": {
+      "$date": "2026-11-25T09:57:35.910Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-25T09:57:35.910Z"
+    },
+    "__v": 0
+  }
+]

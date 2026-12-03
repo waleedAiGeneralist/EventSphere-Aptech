@@ -1,0 +1,58 @@
+[
+  {
+    "_id": {
+      "$oid": "6b06b10f703590305ba6c50a"
+    },
+    "sender": {
+      "$oid": "6b01f1549d0b4ec914bb9398"
+    },
+    "recipient": {
+      "$oid": "6b0299c4698b7262a0fa85a3"
+    },
+    "expo": {
+      "$oid": "6b06b10f703590305ba6c4cd"
+    },
+    "booth": {
+      "$oid": "6b06b10f703590305ba6c4d5"
+    },
+    "channelType": "organizer_support",
+    "subject": "Welcome to Tech & Innovation Expo 2026 — Booth A-02 Confirmed",
+    "body": "Hi Waleed, welcome aboard! Your exhibitor application is approved and Booth A-02 in Zone A is reserved. Let us know if you need extra power drops or badge passes for your staff.",
+    "read": false,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-11-25T09:57:35.935Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-25T09:57:35.935Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b06b10f703590305ba6c50b"
+    },
+    "sender": {
+      "$oid": "6b06b10a7bb2cd4068ef1d79"
+    },
+    "recipient": {
+      "$oid": "6b0299c4698b7262a0fa85a3"
+    },
+    "expo": {
+      "$oid": "6b06b10f703590305ba6c4cd"
+    },
+    "booth": {
+      "$oid": "6b06b10f703590305ba6c4d4"
+    },
+    "channelType": "exhibitor_collab",
+    "subject": "Hello from Booth A-01 (TechVision Labs) — Neighbor Collaboration",
+    "body": "Hi Waleed! We are right next to you at Booth A-01. Would love to coordinate a joint AI + E-Commerce live demo slot during the Day 1 networking mixer. Feel free to reply here!",
+    "read": false,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-11-25T09:57:35.935Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-25T09:57:35.935Z"
+    }
+  }
+]

@@ -1,23 +1,41 @@
 import { useState } from 'react';
-import { Link } from 'react-router-dom';
+import { Link, useNavigate } from 'react-router-dom';
+import axios from 'axios';
 import PageHeader from '../components/PageHeader';
 import Notice from '../components/Notice';
+
+function dashboardForRole(role) {
+  if (role === 'admin') return '/admin';
+  if (role === 'exhibutor' || role === 'exhibitor') return '/exhibutor';
+  return '/attendee';
+}
 
 export default function Login() {
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
   const [error, setError] = useState('');
-  const [note, setNote] = useState('');
+  const [pending, setPending] = useState(false);
+  const navigate = useNavigate();
 
-  const onSubmit = (event) => {
+  const onSubmit = async (event) => {
     event.preventDefault();
-    setNote('');
     if (!email.trim() || !password) {
       setError('Enter the email and password for your account.');
       return;
     }
     setError('');
-    setNote('Sign-in is not connected on this public preview. You can still browse expos, bookmark sessions, and write to the desk.');
+    setPending(true);
+    try {
+      const res = await axios.post('/api/auth/login', { email, password });
+      const role = res.data.data.role;
+      localStorage.setItem('token', res.data.token);
+      localStorage.setItem('role', role);
+      navigate(dashboardForRole(role));
+    } catch (err) {
+      setError(err.response?.data?.message || 'Invalid credentials');
+    } finally {
+      setPending(false);
+    }
   };
 
   return (
@@ -30,7 +48,6 @@ export default function Login() {
         />
         <form className="card form-card" onSubmit={onSubmit} noValidate>
           {error ? <Notice tone="error">{error}</Notice> : null}
-          {note ? <Notice tone="info">{note}</Notice> : null}
           <div className="form">
             <label className="field">
               <span>Email</span>
@@ -50,8 +67,11 @@ export default function Login() {
                 onChange={(event) => setPassword(event.target.value)}
               />
             </label>
-            <button className="btn btn-primary" type="submit">Login</button>
+            <button className="btn btn-primary" type="submit" disabled={pending}>
+              {pending ? 'Signing in…' : 'Login'}
+            </button>
           </div>
+          <p className="hint"><Link to="/forgot-password">Forgot password?</Link></p>
           <p className="hint">No account yet? <Link to="/register">Register</Link></p>
         </form>
       </div>

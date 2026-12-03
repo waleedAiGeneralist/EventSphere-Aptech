@@ -1,18 +1,24 @@
 import { useState } from 'react';
-import { Link } from 'react-router-dom';
+import { Link, useNavigate } from 'react-router-dom';
+import axios from 'axios';
 import PageHeader from '../components/PageHeader';
 import Notice from '../components/Notice';
 
-const ROLES = ['Attendee', 'Exhibitor', 'Organizer'];
+const ROLES = [
+  { label: 'Attendee', value: 'attendee' },
+  { label: 'Exhibitor', value: 'exhibutor' },
+];
 
 export default function Register() {
-  const [fields, setFields] = useState({ name: '', email: '', role: 'Attendee', password: '', confirm: '' });
+  const [fields, setFields] = useState({ name: '', email: '', role: 'attendee', password: '', confirm: '' });
   const [error, setError] = useState('');
   const [note, setNote] = useState('');
+  const [pending, setPending] = useState(false);
+  const navigate = useNavigate();
 
   const update = (key) => (event) => setFields((current) => ({ ...current, [key]: event.target.value }));
 
-  const onSubmit = (event) => {
+  const onSubmit = async (event) => {
     event.preventDefault();
     setNote('');
     if (!fields.name.trim() || !fields.email.trim()) {
@@ -28,8 +34,21 @@ export default function Register() {
       return;
     }
     setError('');
-    setFields((current) => ({ ...current, password: '', confirm: '' }));
-    setNote('Registration is not connected on this public preview, and this password was not stored. Browse the floor as a guest, or write to the desk if you need a stand.');
+    setPending(true);
+    try {
+      await axios.post('/api/auth/register', {
+        name: fields.name,
+        email: fields.email,
+        password: fields.password,
+        role: fields.role,
+      });
+      setNote('Account created. You can log in now.');
+      navigate('/login');
+    } catch (err) {
+      setError(err.response?.data?.message || 'Registration failed');
+    } finally {
+      setPending(false);
+    }
   };
 
   return (
@@ -38,7 +57,7 @@ export default function Register() {
         <PageHeader
           kicker="Account"
           title="Register"
-          lede="Tell us the role you are coming as. Accounts switch on when the auth service is connected."
+          lede="Tell us the role you are coming as. Organizer accounts are created by an administrator."
         />
         <form className="card form-card" onSubmit={onSubmit} noValidate>
           {error ? <Notice tone="error">{error}</Notice> : null}
@@ -55,7 +74,9 @@ export default function Register() {
             <label className="field">
               <span>Role</span>
               <select value={fields.role} onChange={update('role')}>
-                {ROLES.map((role) => <option key={role}>{role}</option>)}
+                {ROLES.map((role) => (
+                  <option key={role.value} value={role.value}>{role.label}</option>
+                ))}
               </select>
             </label>
             <label className="field">
@@ -66,7 +87,9 @@ export default function Register() {
               <span>Confirm password</span>
               <input type="password" autoComplete="new-password" value={fields.confirm} onChange={update('confirm')} />
             </label>
-            <button className="btn btn-primary" type="submit">Create account</button>
+            <button className="btn btn-primary" type="submit" disabled={pending}>
+              {pending ? 'Creating account…' : 'Create account'}
+            </button>
           </div>
           <p className="hint">Already registered? <Link to="/login">Login</Link></p>
         </form>

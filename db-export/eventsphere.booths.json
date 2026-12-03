@@ -1,0 +1,1374 @@
+[
+  {
+    "_id": {
+      "$oid": "6b06b10f703590305ba6c4d4"
+    },
+    "expo": {
+      "$oid": "6b06b10f703590305ba6c4cd"
+    },
+    "boothNumber": "A-01",
+    "zone": "Zone A (Main Entrance)",
+    "row": 1,
+    "col": 1,
+    "size": "3x3m",
+    "type": "Corner",
+    "price": 800,
+    "amenities": [
+      "Power Outlet",
+      "High-Speed WiFi",
+      "1 Display Table",
+      "2 Chairs"
+    ],
+    "status": "occupied",
+    "reservedBy": {
+      "$oid": "6b06b10a7bb2cd4068ef1d79"
+    },
+    "exhibitorProfile": {
+      "$oid": "6b06b10f703590305ba6c4bd"
+    },
+    "boothNotes": "",
+    "showcasedProducts": [
+      {
+        "name": "VisionCore AI",
+        "category": "Software",
+        "description": "Real-time retail & warehouse analytics platform",
+        "_id": {
+          "$oid": "6b06b10f703590305ba6c4be"
+        }
+      },
+      {
+        "name": "CloudPulse Monitor",
+        "category": "SaaS",
+        "description": "Zero-downtime infrastructure observability",
+        "_id": {
+          "$oid": "6b06b10f703590305ba6c4bf"
+        }
+      }
+    ],
+    "staffInfo": [
+      {
+        "name": "Ayesha Khan",
+        "role": "Lead Solutions Architect",
+        "email": "techvision@eventsphere.com",
+        "phone": "+92-300-5550101",
+        "shift": "Morning & Afternoon",
+        "_id": {
+          "$oid": "6b06b10f703590305ba6c4fa"
+        }
+      }
+    ],
+    "__v": 1,
+    "createdAt": {
+      "$date": "2026-11-25T09:57:35.913Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-25T09:57:35.923Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b06b10f703590305ba6c4d5"
+    },
+    "expo": {
+      "$oid": "6b06b10f703590305ba6c4cd"
+    },
+    "boothNumber": "A-02",
+    "zone": "Zone A (Main Entrance)",
+    "row": 1,
+    "col": 2,
+    "size": "6x3m",
+    "type": "Premium",
+    "price": 950,
+    "amenities": [
+      "Dual Power Outlets",
+      "High-Speed WiFi",
+      "Display Counter",
+      "4 Chairs"
+    ],
+    "status": "reserved",
+    "reservedBy": {
+      "$oid": "6b0299c4698b7262a0fa85a3"
+    },
+    "exhibitorProfile": {
+      "$oid": "6b06b10f703590305ba6c4c9"
+    },
+    "boothNotes": "Requires early setup access at 8:00 AM for dual demo monitors.",
+    "showcasedProducts": [
+      {
+        "name": "Fabriqa Commerce Suite",
+        "category": "E-Commerce",
+        "description": "Omnichannel storefront and inventory portal",
+        "_id": {
+          "$oid": "6b06b10f703590305ba6c4ca"
+        }
+      },
+      {
+        "name": "AI Launchpad Copilot",
+        "category": "AI Services",
+        "description": "Custom workflow automation and agent tooling",
+        "_id": {
+          "$oid": "6b06b10f703590305ba6c4cb"
+        }
+      }
+    ],
+    "staffInfo": [
+      {
+        "name": "Waleed",
+        "role": "Founder & Booth Lead",
+        "email": "waleed@gmail.com",
+        "phone": "+92-300-5550199",
+        "shift": "Full Day",
+        "_id": {
+          "$oid": "6b06b10f703590305ba6c4fd"
+        }
+      },
+      {
+        "name": "Hamza Ali",
+        "role": "Product Demo Specialist",
+        "email": "hamza@sygnea.example.com",
+        "phone": "+92-300-5550188",
+        "shift": "Afternoon",
+        "_id": {
+          "$oid": "6b06b10f703590305ba6c4fe"
+        }
+      }
+    ],
+    "__v": 1,
+    "createdAt": {
+      "$date": "2026-11-25T09:57:35.914Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-25T09:57:35.926Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b06b10f703590305ba6c4d6"
+    },
+    "expo": {
+      "$oid": "6b06b10f703590305ba6c4cd"
+    },
+    "boothNumber": "A-03",
+    "zone": "Zone A (Main Entrance)",
+    "row": 1,
+    "col": 3,
+    "size": "6x3m",
+    "type": "Premium",
+    "price": 950,
+    "amenities": [
+      "Dual Power Outlets",
+      "High-Speed WiFi",
+      "Display Counter",
+      "4 Chairs"
+    ],
+    "status": "occupied",
+    "reservedBy": {
+      "$oid": "6b06b10a7bb2cd4068ef1d7e"
+    },
+    "exhibitorProfile": {
+      "$oid": "6b06b10f703590305ba6c4c1"
+    },
+    "boothNotes": "",
+    "showcasedProducts": [
+      {
+        "name": "ShieldPay Guard",
+        "category": "Security",
+        "description": "ML-powered transaction anomaly firewall",
+        "_id": {
+          "$oid": "6b06b10f703590305ba6c4c2"
+        }
+      },
+      {
+        "name": "VerifyID SDK",
+        "category": "Identity",
+        "description": "Instant liveness and document verification",
+        "_id": {
+          "$oid": "6b06b10f703590305ba6c4c3"
+        }
+      }
+    ],
+    "staffInfo": [
+      {
+        "name": "Bilal Raza",
+        "role": "Head of Security Engineering",
+        "email": "nexusai@eventsphere.com",
+        "phone": "+92-321-5550202",
+        "shift": "Full Day",
+        "_id": {
+          "$oid": "6b06b10f703590305ba6c501"
+        }
+      }
+    ],
+    "__v": 1,
+    "createdAt": {
+      "$date": "2026-11-25T09:57:35.914Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-25T09:57:35.928Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b06b10f703590305ba6c4d7"
+    },
+    "expo": {
+      "$oid": "6b06b10f703590305ba6c4cd"
+    },
+    "boothNumber": "A-04",
+    "zone": "Zone A (Main Entrance)",
+    "row": 1,
+    "col": 4,
+    "size": "3x3m",
+    "type": "Corner",
+    "price": 800,
+    "amenities": [
+      "Power Outlet",
+      "High-Speed WiFi",
+      "1 Display Table",
+      "2 Chairs"
+    ],
+    "status": "available",
+    "reservedBy": null,
+    "exhibitorProfile": null,
+    "boothNotes": "",
+    "showcasedProducts": [],
+    "staffInfo": [],
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-11-25T09:57:35.914Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-25T09:57:35.914Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b06b10f703590305ba6c4d8"
+    },
+    "expo": {
+      "$oid": "6b06b10f703590305ba6c4cd"
+    },
+    "boothNumber": "B-01",
+    "zone": "Zone B (Central Island)",
+    "row": 2,
+    "col": 1,
+    "size": "3x3m",
+    "type": "Standard",
+    "price": 550,
+    "amenities": [
+      "Power Outlet",
+      "High-Speed WiFi",
+      "1 Display Table",
+      "2 Chairs"
+    ],
+    "status": "available",
+    "reservedBy": null,
+    "exhibitorProfile": null,
+    "boothNotes": "",
+    "showcasedProducts": [],
+    "staffInfo": [],
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-11-25T09:57:35.914Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-25T09:57:35.914Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b06b10f703590305ba6c4d9"
+    },
+    "expo": {
+      "$oid": "6b06b10f703590305ba6c4cd"
+    },
+    "boothNumber": "B-02",
+    "zone": "Zone B (Central Island)",
+    "row": 2,
+    "col": 2,
+    "size": "6x6m",
+    "type": "Island",
+    "price": 1200,
+    "amenities": [
+      "3-Phase Power",
+      "Dedicated WiFi",
+      "2 LED Screens",
+      "Private Lounge"
+    ],
+    "status": "reserved",
+    "reservedBy": {
+      "$oid": "6b06b10a7bb2cd4068ef1d83"
+    },
+    "exhibitorProfile": {
+      "$oid": "6b06b10f703590305ba6c4c5"
+    },
+    "boothNotes": "",
+    "showcasedProducts": [
+      {
+        "name": "SolarGrid Node",
+        "category": "Hardware",
+        "description": "IoT inverter telemetry & predictive maintenance",
+        "_id": {
+          "$oid": "6b06b10f703590305ba6c4c6"
+        }
+      },
+      {
+        "name": "EcoTrack Dashboard",
+        "category": "Analytics",
+        "description": "Carbon footprint & energy KPI tracker",
+        "_id": {
+          "$oid": "6b06b10f703590305ba6c4c7"
+        }
+      }
+    ],
+    "staffInfo": [],
+    "__v": 1,
+    "createdAt": {
+      "$date": "2026-11-25T09:57:35.914Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-25T09:57:35.929Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b06b10f703590305ba6c4da"
+    },
+    "expo": {
+      "$oid": "6b06b10f703590305ba6c4cd"
+    },
+    "boothNumber": "B-03",
+    "zone": "Zone B (Central Island)",
+    "row": 2,
+    "col": 3,
+    "size": "6x6m",
+    "type": "Island",
+    "price": 1200,
+    "amenities": [
+      "3-Phase Power",
+      "Dedicated WiFi",
+      "2 LED Screens",
+      "Private Lounge"
+    ],
+    "status": "available",
+    "reservedBy": null,
+    "exhibitorProfile": null,
+    "boothNotes": "",
+    "showcasedProducts": [],
+    "staffInfo": [],
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-11-25T09:57:35.914Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-25T09:57:35.914Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b06b10f703590305ba6c4db"
+    },
+    "expo": {
+      "$oid": "6b06b10f703590305ba6c4cd"
+    },
+    "boothNumber": "B-04",
+    "zone": "Zone B (Central Island)",
+    "row": 2,
+    "col": 4,
+    "size": "3x3m",
+    "type": "Standard",
+    "price": 550,
+    "amenities": [
+      "Power Outlet",
+      "High-Speed WiFi",
+      "1 Display Table",
+      "2 Chairs"
+    ],
+    "status": "available",
+    "reservedBy": null,
+    "exhibitorProfile": null,
+    "boothNotes": "",
+    "showcasedProducts": [],
+    "staffInfo": [],
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-11-25T09:57:35.914Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-25T09:57:35.914Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b06b10f703590305ba6c4dc"
+    },
+    "expo": {
+      "$oid": "6b06b10f703590305ba6c4cd"
+    },
+    "boothNumber": "C-01",
+    "zone": "Zone C (Tech Lounge)",
+    "row": 3,
+    "col": 1,
+    "size": "3x3m",
+    "type": "Corner",
+    "price": 800,
+    "amenities": [
+      "Power Outlet",
+      "High-Speed WiFi",
+      "1 Display Table",
+      "2 Chairs"
+    ],
+    "status": "available",
+    "reservedBy": null,
+    "exhibitorProfile": null,
+    "boothNotes": "",
+    "showcasedProducts": [],
+    "staffInfo": [],
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-11-25T09:57:35.914Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-25T09:57:35.914Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b06b10f703590305ba6c4dd"
+    },
+    "expo": {
+      "$oid": "6b06b10f703590305ba6c4cd"
+    },
+    "boothNumber": "C-02",
+    "zone": "Zone C (Tech Lounge)",
+    "row": 3,
+    "col": 2,
+    "size": "3x3m",
+    "type": "Standard",
+    "price": 550,
+    "amenities": [
+      "Power Outlet",
+      "High-Speed WiFi",
+      "1 Display Table",
+      "2 Chairs"
+    ],
+    "status": "available",
+    "reservedBy": null,
+    "exhibitorProfile": null,
+    "boothNotes": "",
+    "showcasedProducts": [],
+    "staffInfo": [],
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-11-25T09:57:35.914Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-25T09:57:35.914Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b06b10f703590305ba6c4de"
+    },
+    "expo": {
+      "$oid": "6b06b10f703590305ba6c4cd"
+    },
+    "boothNumber": "C-03",
+    "zone": "Zone C (Tech Lounge)",
+    "row": 3,
+    "col": 3,
+    "size": "3x3m",
+    "type": "Standard",
+    "price": 550,
+    "amenities": [
+      "Power Outlet",
+      "High-Speed WiFi",
+      "1 Display Table",
+      "2 Chairs"
+    ],
+    "status": "available",
+    "reservedBy": null,
+    "exhibitorProfile": null,
+    "boothNotes": "",
+    "showcasedProducts": [],
+    "staffInfo": [],
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-11-25T09:57:35.914Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-25T09:57:35.914Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b06b10f703590305ba6c4df"
+    },
+    "expo": {
+      "$oid": "6b06b10f703590305ba6c4cd"
+    },
+    "boothNumber": "C-04",
+    "zone": "Zone C (Tech Lounge)",
+    "row": 3,
+    "col": 4,
+    "size": "3x3m",
+    "type": "Corner",
+    "price": 800,
+    "amenities": [
+      "Power Outlet",
+      "High-Speed WiFi",
+      "1 Display Table",
+      "2 Chairs"
+    ],
+    "status": "maintenance",
+    "reservedBy": null,
+    "exhibitorProfile": null,
+    "boothNotes": "",
+    "showcasedProducts": [],
+    "staffInfo": [],
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-11-25T09:57:35.914Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-25T09:57:35.930Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b06b10f703590305ba6c4e0"
+    },
+    "expo": {
+      "$oid": "6b06b10f703590305ba6c4d0"
+    },
+    "boothNumber": "A-01",
+    "zone": "Zone A (Retail Front)",
+    "row": 1,
+    "col": 1,
+    "size": "3x3m",
+    "type": "Corner",
+    "price": 800,
+    "amenities": [
+      "Power Outlet",
+      "High-Speed WiFi",
+      "1 Display Table",
+      "2 Chairs"
+    ],
+    "status": "occupied",
+    "reservedBy": {
+      "$oid": "6b06b10a7bb2cd4068ef1d7e"
+    },
+    "exhibitorProfile": {
+      "$oid": "6b06b10f703590305ba6c4c1"
+    },
+    "boothNotes": "",
+    "showcasedProducts": [
+      {
+        "name": "ShieldPay Guard",
+        "category": "Security",
+        "description": "ML-powered transaction anomaly firewall",
+        "_id": {
+          "$oid": "6b06b10f703590305ba6c4c2"
+        }
+      },
+      {
+        "name": "VerifyID SDK",
+        "category": "Identity",
+        "description": "Instant liveness and document verification",
+        "_id": {
+          "$oid": "6b06b10f703590305ba6c4c3"
+        }
+      }
+    ],
+    "staffInfo": [],
+    "__v": 1,
+    "createdAt": {
+      "$date": "2026-11-25T09:57:35.918Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-25T09:57:35.931Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b06b10f703590305ba6c4e1"
+    },
+    "expo": {
+      "$oid": "6b06b10f703590305ba6c4d0"
+    },
+    "boothNumber": "A-02",
+    "zone": "Zone A (Retail Front)",
+    "row": 1,
+    "col": 2,
+    "size": "6x3m",
+    "type": "Premium",
+    "price": 950,
+    "amenities": [
+      "Dual Power Outlets",
+      "High-Speed WiFi",
+      "Display Counter",
+      "4 Chairs"
+    ],
+    "status": "available",
+    "reservedBy": null,
+    "exhibitorProfile": null,
+    "boothNotes": "",
+    "showcasedProducts": [],
+    "staffInfo": [],
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-11-25T09:57:35.918Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-25T09:57:35.918Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b06b10f703590305ba6c4e2"
+    },
+    "expo": {
+      "$oid": "6b06b10f703590305ba6c4d0"
+    },
+    "boothNumber": "A-03",
+    "zone": "Zone A (Retail Front)",
+    "row": 1,
+    "col": 3,
+    "size": "6x3m",
+    "type": "Premium",
+    "price": 950,
+    "amenities": [
+      "Dual Power Outlets",
+      "High-Speed WiFi",
+      "Display Counter",
+      "4 Chairs"
+    ],
+    "status": "available",
+    "reservedBy": null,
+    "exhibitorProfile": null,
+    "boothNotes": "",
+    "showcasedProducts": [],
+    "staffInfo": [],
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-11-25T09:57:35.918Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-25T09:57:35.918Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b06b10f703590305ba6c4e3"
+    },
+    "expo": {
+      "$oid": "6b06b10f703590305ba6c4d0"
+    },
+    "boothNumber": "A-04",
+    "zone": "Zone A (Retail Front)",
+    "row": 1,
+    "col": 4,
+    "size": "3x3m",
+    "type": "Corner",
+    "price": 800,
+    "amenities": [
+      "Power Outlet",
+      "High-Speed WiFi",
+      "1 Display Table",
+      "2 Chairs"
+    ],
+    "status": "available",
+    "reservedBy": null,
+    "exhibitorProfile": null,
+    "boothNotes": "",
+    "showcasedProducts": [],
+    "staffInfo": [],
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-11-25T09:57:35.918Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-25T09:57:35.918Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b06b10f703590305ba6c4e4"
+    },
+    "expo": {
+      "$oid": "6b06b10f703590305ba6c4d0"
+    },
+    "boothNumber": "B-01",
+    "zone": "Zone B (Fintech Hub)",
+    "row": 2,
+    "col": 1,
+    "size": "3x3m",
+    "type": "Standard",
+    "price": 550,
+    "amenities": [
+      "Power Outlet",
+      "High-Speed WiFi",
+      "1 Display Table",
+      "2 Chairs"
+    ],
+    "status": "available",
+    "reservedBy": null,
+    "exhibitorProfile": null,
+    "boothNotes": "",
+    "showcasedProducts": [],
+    "staffInfo": [],
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-11-25T09:57:35.918Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-25T09:57:35.918Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b06b10f703590305ba6c4e5"
+    },
+    "expo": {
+      "$oid": "6b06b10f703590305ba6c4d0"
+    },
+    "boothNumber": "B-02",
+    "zone": "Zone B (Fintech Hub)",
+    "row": 2,
+    "col": 2,
+    "size": "6x6m",
+    "type": "Island",
+    "price": 1200,
+    "amenities": [
+      "3-Phase Power",
+      "Dedicated WiFi",
+      "2 LED Screens",
+      "Private Lounge"
+    ],
+    "status": "available",
+    "reservedBy": null,
+    "exhibitorProfile": null,
+    "boothNotes": "",
+    "showcasedProducts": [],
+    "staffInfo": [],
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-11-25T09:57:35.918Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-25T09:57:35.918Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b06b10f703590305ba6c4e6"
+    },
+    "expo": {
+      "$oid": "6b06b10f703590305ba6c4d0"
+    },
+    "boothNumber": "B-03",
+    "zone": "Zone B (Fintech Hub)",
+    "row": 2,
+    "col": 3,
+    "size": "6x6m",
+    "type": "Island",
+    "price": 1200,
+    "amenities": [
+      "3-Phase Power",
+      "Dedicated WiFi",
+      "2 LED Screens",
+      "Private Lounge"
+    ],
+    "status": "available",
+    "reservedBy": null,
+    "exhibitorProfile": null,
+    "boothNotes": "",
+    "showcasedProducts": [],
+    "staffInfo": [],
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-11-25T09:57:35.918Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-25T09:57:35.918Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b06b10f703590305ba6c4e7"
+    },
+    "expo": {
+      "$oid": "6b06b10f703590305ba6c4d0"
+    },
+    "boothNumber": "B-04",
+    "zone": "Zone B (Fintech Hub)",
+    "row": 2,
+    "col": 4,
+    "size": "3x3m",
+    "type": "Standard",
+    "price": 550,
+    "amenities": [
+      "Power Outlet",
+      "High-Speed WiFi",
+      "1 Display Table",
+      "2 Chairs"
+    ],
+    "status": "available",
+    "reservedBy": null,
+    "exhibitorProfile": null,
+    "boothNotes": "",
+    "showcasedProducts": [],
+    "staffInfo": [],
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-11-25T09:57:35.918Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-25T09:57:35.918Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b06b10f703590305ba6c4e8"
+    },
+    "expo": {
+      "$oid": "6b06b10f703590305ba6c4d0"
+    },
+    "boothNumber": "C-01",
+    "zone": "Zone C (Logistics Bay)",
+    "row": 3,
+    "col": 1,
+    "size": "3x3m",
+    "type": "Corner",
+    "price": 800,
+    "amenities": [
+      "Power Outlet",
+      "High-Speed WiFi",
+      "1 Display Table",
+      "2 Chairs"
+    ],
+    "status": "available",
+    "reservedBy": null,
+    "exhibitorProfile": null,
+    "boothNotes": "",
+    "showcasedProducts": [],
+    "staffInfo": [],
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-11-25T09:57:35.918Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-25T09:57:35.918Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b06b10f703590305ba6c4e9"
+    },
+    "expo": {
+      "$oid": "6b06b10f703590305ba6c4d0"
+    },
+    "boothNumber": "C-02",
+    "zone": "Zone C (Logistics Bay)",
+    "row": 3,
+    "col": 2,
+    "size": "3x3m",
+    "type": "Standard",
+    "price": 550,
+    "amenities": [
+      "Power Outlet",
+      "High-Speed WiFi",
+      "1 Display Table",
+      "2 Chairs"
+    ],
+    "status": "available",
+    "reservedBy": null,
+    "exhibitorProfile": null,
+    "boothNotes": "",
+    "showcasedProducts": [],
+    "staffInfo": [],
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-11-25T09:57:35.918Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-25T09:57:35.918Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b06b10f703590305ba6c4ea"
+    },
+    "expo": {
+      "$oid": "6b06b10f703590305ba6c4d0"
+    },
+    "boothNumber": "C-03",
+    "zone": "Zone C (Logistics Bay)",
+    "row": 3,
+    "col": 3,
+    "size": "3x3m",
+    "type": "Standard",
+    "price": 550,
+    "amenities": [
+      "Power Outlet",
+      "High-Speed WiFi",
+      "1 Display Table",
+      "2 Chairs"
+    ],
+    "status": "available",
+    "reservedBy": null,
+    "exhibitorProfile": null,
+    "boothNotes": "",
+    "showcasedProducts": [],
+    "staffInfo": [],
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-11-25T09:57:35.918Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-25T09:57:35.918Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b06b10f703590305ba6c4eb"
+    },
+    "expo": {
+      "$oid": "6b06b10f703590305ba6c4d0"
+    },
+    "boothNumber": "C-04",
+    "zone": "Zone C (Logistics Bay)",
+    "row": 3,
+    "col": 4,
+    "size": "3x3m",
+    "type": "Corner",
+    "price": 800,
+    "amenities": [
+      "Power Outlet",
+      "High-Speed WiFi",
+      "1 Display Table",
+      "2 Chairs"
+    ],
+    "status": "available",
+    "reservedBy": null,
+    "exhibitorProfile": null,
+    "boothNotes": "",
+    "showcasedProducts": [],
+    "staffInfo": [],
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-11-25T09:57:35.918Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-25T09:57:35.918Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b06b10f703590305ba6c4ec"
+    },
+    "expo": {
+      "$oid": "6b06b10f703590305ba6c4d2"
+    },
+    "boothNumber": "A-01",
+    "zone": "Zone A (Solar & Grid)",
+    "row": 1,
+    "col": 1,
+    "size": "3x3m",
+    "type": "Corner",
+    "price": 800,
+    "amenities": [
+      "Power Outlet",
+      "High-Speed WiFi",
+      "1 Display Table",
+      "2 Chairs"
+    ],
+    "status": "available",
+    "reservedBy": null,
+    "exhibitorProfile": null,
+    "boothNotes": "",
+    "showcasedProducts": [],
+    "staffInfo": [],
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-11-25T09:57:35.920Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-25T09:57:35.920Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b06b10f703590305ba6c4ed"
+    },
+    "expo": {
+      "$oid": "6b06b10f703590305ba6c4d2"
+    },
+    "boothNumber": "A-02",
+    "zone": "Zone A (Solar & Grid)",
+    "row": 1,
+    "col": 2,
+    "size": "6x3m",
+    "type": "Premium",
+    "price": 950,
+    "amenities": [
+      "Dual Power Outlets",
+      "High-Speed WiFi",
+      "Display Counter",
+      "4 Chairs"
+    ],
+    "status": "available",
+    "reservedBy": null,
+    "exhibitorProfile": null,
+    "boothNotes": "",
+    "showcasedProducts": [],
+    "staffInfo": [],
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-11-25T09:57:35.921Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-25T09:57:35.921Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b06b10f703590305ba6c4ee"
+    },
+    "expo": {
+      "$oid": "6b06b10f703590305ba6c4d2"
+    },
+    "boothNumber": "A-03",
+    "zone": "Zone A (Solar & Grid)",
+    "row": 1,
+    "col": 3,
+    "size": "6x3m",
+    "type": "Premium",
+    "price": 950,
+    "amenities": [
+      "Dual Power Outlets",
+      "High-Speed WiFi",
+      "Display Counter",
+      "4 Chairs"
+    ],
+    "status": "available",
+    "reservedBy": null,
+    "exhibitorProfile": null,
+    "boothNotes": "",
+    "showcasedProducts": [],
+    "staffInfo": [],
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-11-25T09:57:35.921Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-25T09:57:35.921Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b06b10f703590305ba6c4ef"
+    },
+    "expo": {
+      "$oid": "6b06b10f703590305ba6c4d2"
+    },
+    "boothNumber": "A-04",
+    "zone": "Zone A (Solar & Grid)",
+    "row": 1,
+    "col": 4,
+    "size": "3x3m",
+    "type": "Corner",
+    "price": 800,
+    "amenities": [
+      "Power Outlet",
+      "High-Speed WiFi",
+      "1 Display Table",
+      "2 Chairs"
+    ],
+    "status": "available",
+    "reservedBy": null,
+    "exhibitorProfile": null,
+    "boothNotes": "",
+    "showcasedProducts": [],
+    "staffInfo": [],
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-11-25T09:57:35.921Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-25T09:57:35.921Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b06b10f703590305ba6c4f0"
+    },
+    "expo": {
+      "$oid": "6b06b10f703590305ba6c4d2"
+    },
+    "boothNumber": "B-01",
+    "zone": "Zone B (Smart Mobility)",
+    "row": 2,
+    "col": 1,
+    "size": "3x3m",
+    "type": "Standard",
+    "price": 550,
+    "amenities": [
+      "Power Outlet",
+      "High-Speed WiFi",
+      "1 Display Table",
+      "2 Chairs"
+    ],
+    "status": "available",
+    "reservedBy": null,
+    "exhibitorProfile": null,
+    "boothNotes": "",
+    "showcasedProducts": [],
+    "staffInfo": [],
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-11-25T09:57:35.921Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-25T09:57:35.921Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b06b10f703590305ba6c4f1"
+    },
+    "expo": {
+      "$oid": "6b06b10f703590305ba6c4d2"
+    },
+    "boothNumber": "B-02",
+    "zone": "Zone B (Smart Mobility)",
+    "row": 2,
+    "col": 2,
+    "size": "6x6m",
+    "type": "Island",
+    "price": 1200,
+    "amenities": [
+      "3-Phase Power",
+      "Dedicated WiFi",
+      "2 LED Screens",
+      "Private Lounge"
+    ],
+    "status": "available",
+    "reservedBy": null,
+    "exhibitorProfile": null,
+    "boothNotes": "",
+    "showcasedProducts": [],
+    "staffInfo": [],
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-11-25T09:57:35.921Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-25T09:57:35.921Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b06b10f703590305ba6c4f2"
+    },
+    "expo": {
+      "$oid": "6b06b10f703590305ba6c4d2"
+    },
+    "boothNumber": "B-03",
+    "zone": "Zone B (Smart Mobility)",
+    "row": 2,
+    "col": 3,
+    "size": "6x6m",
+    "type": "Island",
+    "price": 1200,
+    "amenities": [
+      "3-Phase Power",
+      "Dedicated WiFi",
+      "2 LED Screens",
+      "Private Lounge"
+    ],
+    "status": "available",
+    "reservedBy": null,
+    "exhibitorProfile": null,
+    "boothNotes": "",
+    "showcasedProducts": [],
+    "staffInfo": [],
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-11-25T09:57:35.921Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-25T09:57:35.921Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b06b10f703590305ba6c4f3"
+    },
+    "expo": {
+      "$oid": "6b06b10f703590305ba6c4d2"
+    },
+    "boothNumber": "B-04",
+    "zone": "Zone B (Smart Mobility)",
+    "row": 2,
+    "col": 4,
+    "size": "3x3m",
+    "type": "Standard",
+    "price": 550,
+    "amenities": [
+      "Power Outlet",
+      "High-Speed WiFi",
+      "1 Display Table",
+      "2 Chairs"
+    ],
+    "status": "available",
+    "reservedBy": null,
+    "exhibitorProfile": null,
+    "boothNotes": "",
+    "showcasedProducts": [],
+    "staffInfo": [],
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-11-25T09:57:35.921Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-25T09:57:35.921Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b06b10f703590305ba6c4f4"
+    },
+    "expo": {
+      "$oid": "6b06b10f703590305ba6c4d2"
+    },
+    "boothNumber": "C-01",
+    "zone": "Zone C (Green Startups)",
+    "row": 3,
+    "col": 1,
+    "size": "3x3m",
+    "type": "Corner",
+    "price": 800,
+    "amenities": [
+      "Power Outlet",
+      "High-Speed WiFi",
+      "1 Display Table",
+      "2 Chairs"
+    ],
+    "status": "available",
+    "reservedBy": null,
+    "exhibitorProfile": null,
+    "boothNotes": "",
+    "showcasedProducts": [],
+    "staffInfo": [],
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-11-25T09:57:35.921Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-25T09:57:35.921Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b06b10f703590305ba6c4f5"
+    },
+    "expo": {
+      "$oid": "6b06b10f703590305ba6c4d2"
+    },
+    "boothNumber": "C-02",
+    "zone": "Zone C (Green Startups)",
+    "row": 3,
+    "col": 2,
+    "size": "3x3m",
+    "type": "Standard",
+    "price": 550,
+    "amenities": [
+      "Power Outlet",
+      "High-Speed WiFi",
+      "1 Display Table",
+      "2 Chairs"
+    ],
+    "status": "available",
+    "reservedBy": null,
+    "exhibitorProfile": null,
+    "boothNotes": "",
+    "showcasedProducts": [],
+    "staffInfo": [],
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-11-25T09:57:35.921Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-25T09:57:35.921Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b06b10f703590305ba6c4f6"
+    },
+    "expo": {
+      "$oid": "6b06b10f703590305ba6c4d2"
+    },
+    "boothNumber": "C-03",
+    "zone": "Zone C (Green Startups)",
+    "row": 3,
+    "col": 3,
+    "size": "3x3m",
+    "type": "Standard",
+    "price": 550,
+    "amenities": [
+      "Power Outlet",
+      "High-Speed WiFi",
+      "1 Display Table",
+      "2 Chairs"
+    ],
+    "status": "available",
+    "reservedBy": null,
+    "exhibitorProfile": null,
+    "boothNotes": "",
+    "showcasedProducts": [],
+    "staffInfo": [],
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-11-25T09:57:35.921Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-25T09:57:35.921Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b06b10f703590305ba6c4f7"
+    },
+    "expo": {
+      "$oid": "6b06b10f703590305ba6c4d2"
+    },
+    "boothNumber": "C-04",
+    "zone": "Zone C (Green Startups)",
+    "row": 3,
+    "col": 4,
+    "size": "3x3m",
+    "type": "Corner",
+    "price": 800,
+    "amenities": [
+      "Power Outlet",
+      "High-Speed WiFi",
+      "1 Display Table",
+      "2 Chairs"
+    ],
+    "status": "available",
+    "reservedBy": null,
+    "exhibitorProfile": null,
+    "boothNotes": "",
+    "showcasedProducts": [],
+    "staffInfo": [],
+    "__v": 0,
+    "createdAt": {
+      "$date": "2026-11-25T09:57:35.921Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-25T09:57:35.921Z"
+    }
+  }
+]

@@ -1,0 +1,97 @@
+[
+  {
+    "_id": {
+      "$oid": "6b06b10f703590305ba6c506"
+    },
+    "expo": {
+      "$oid": "6b06b10f703590305ba6c4cd"
+    },
+    "user": {
+      "$oid": "6b0299c4698b7262a0fa85a3"
+    },
+    "exhibitorProfile": {
+      "$oid": "6b06b10f703590305ba6c4c9"
+    },
+    "companyName": "Sygnea Digital Solutions",
+    "industry": "Technology & Digital Products",
+    "contactPerson": "Waleed",
+    "contactEmail": "waleed@gmail.com",
+    "contactPhone": "+92-300-5550199",
+    "productsServices": [
+      "Fabriqa Commerce Suite",
+      "AI Launchpad Copilot"
+    ],
+    "documents": [
+      {
+        "name": "Company_Registration_NTN.pdf",
+        "docType": "Business License",
+        "fileUrl": "https://example.com/docs/sygnea-ntn.pdf",
+        "_id": {
+          "$oid": "6b06b10f703590305ba6c4cc"
+        }
+      }
+    ],
+    "preferredBoothType": "Premium",
+    "preferredBooth": {
+      "$oid": "6b06b10f703590305ba6c4d5"
+    },
+    "assignedBooth": {
+      "$oid": "6b06b10f703590305ba6c4d5"
+    },
+    "notes": "Looking forward to showcasing our AI & Commerce suite near the main entrance.",
+    "status": "approved",
+    "adminRemarks": "Approved! Booth A-02 in Zone A has been confirmed for Sygnea Digital Solutions.",
+    "createdAt": {
+      "$date": "2026-11-25T09:57:35.933Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-25T09:57:35.933Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "6b06b10f703590305ba6c508"
+    },
+    "expo": {
+      "$oid": "6b06b10f703590305ba6c4d0"
+    },
+    "user": {
+      "$oid": "6b0299c4698b7262a0fa85a3"
+    },
+    "exhibitorProfile": {
+      "$oid": "6b06b10f703590305ba6c4c9"
+    },
+    "companyName": "Sygnea Digital Solutions",
+    "industry": "Technology & Digital Products",
+    "contactPerson": "Waleed",
+    "contactEmail": "waleed@gmail.com",
+    "contactPhone": "+92-300-5550199",
+    "productsServices": [
+      "Fabriqa Commerce Suite"
+    ],
+    "documents": [
+      {
+        "name": "Company_Registration_NTN.pdf",
+        "docType": "Business License",
+        "fileUrl": "https://example.com/docs/sygnea-ntn.pdf",
+        "_id": {
+          "$oid": "6b06b10f703590305ba6c4cc"
+        }
+      }
+    ],
+    "preferredBoothType": "Island",
+    "preferredBooth": null,
+    "assignedBooth": null,
+    "notes": "Interested in an Island or Corner booth for live commerce demos.",
+    "status": "approved",
+    "adminRemarks": "Application approved! Please select and reserve an available booth on the Pavilion B floor plan.",
+    "createdAt": {
+      "$date": "2026-11-25T09:57:35.934Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-25T09:57:35.934Z"
+    },
+    "__v": 0
+  }
+]
