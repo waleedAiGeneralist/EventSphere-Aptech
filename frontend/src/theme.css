@@ -1,0 +1,95 @@
+/* EventSphere brand tokens.
+   Sphere Indigo, Spark Coral (graphics), coral text, Midnight.
+   Dark mode: html[data-theme="dark"]. */
+
+:root {
+  --sphere-indigo: #4f43e0;
+  --spark-coral: #ff6b4a;
+  --coral-text: #c53d20;
+  --midnight: #121735;
+
+  --color-primary: var(--sphere-indigo);
+  --color-primary-strong: #3c32c2;
+  --color-primary-soft: #eeedfc;
+  --color-primary-ink: #3a31b0;
+  --color-accent: var(--spark-coral);
+  --color-accent-text: var(--coral-text);
+  --color-accent-chip: #fff1ed;
+  --color-secondary: var(--midnight);
+
+  --color-bg: #f3f2f8;
+  --color-surface: #ffffff;
+  --color-surface-2: #f7f6fc;
+  --color-text: #121735;
+  --color-text-muted: #4e556e;
+  --color-text-soft: #6a7088;
+  --color-border: #e4e2ef;
+  --color-border-strong: #d0cedf;
+  --color-on-primary: #ffffff;
+
+  --color-success: #1b7f52;
+  --color-success-bg: #e5f6ee;
+  --color-warning: #8a6708;
+  --color-warning-bg: #fff4d6;
+  --color-error: #b42318;
+  --color-error-bg: #fdecec;
+  --color-info: #1d5fa8;
+  --color-info-bg: #e7f1fb;
+
+  --booth-available: #1b7f52;
+  --booth-reserved: #a0790a;
+  --booth-occupied: #4f43e0;
+  --booth-maintenance: #5e6478;
+  --floor: #121735;
+
+  --font-heading: "Sora", sans-serif;
+  --font-body: "Inter", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  --radius-sm: 8px;
+  --radius: 14px;
+  --radius-lg: 22px;
+  --shadow: 0 16px 40px rgba(18, 23, 53, 0.08);
+  --header-h: 72px;
+  --max: 1120px;
+  color-scheme: light;
+}
+
+[data-theme="dark"] {
+  --color-primary: #4f43e0;
+  --color-primary-strong: #7c75f2;
+  --color-primary-soft: #2a2660;
+  --color-primary-ink: #d5d2ff;
+  --color-accent: #ff6b4a;
+  --color-accent-text: #c53d20;
+  --color-accent-chip: #fff1ed;
+  --color-secondary: #121735;
+
+  --color-bg: #0c0f1e;
+  --color-surface: #15192e;
+  --color-surface-2: #1c2140;
+  --color-text: #f3f4fb;
+  --color-text-muted: #c5cadc;
+  --color-text-soft: #9aa1ba;
+  --color-border: #2c3358;
+  --color-border-strong: #3d456c;
+  --color-on-primary: #ffffff;
+
+  --color-success: #3ddb93;
+  --color-success-bg: #123528;
+  --color-warning: #e6c15a;
+  --color-warning-bg: #3a2e10;
+  --color-error: #ff8d84;
+  --color-error-bg: #3c1c1a;
+  --color-info: #8ebeff;
+  --color-info-bg: #152844;
+
+  --booth-available: #1b7f52;
+  --booth-reserved: #a0790a;
+  --booth-occupied: #4f43e0;
+  --booth-maintenance: #5e6478;
+  --floor: #0a0d1a;
+
+  --shadow: 0 16px 40px rgba(0, 0, 0, 0.35);
+  color-scheme: dark;
+}
